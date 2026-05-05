@@ -12,5 +12,5 @@ project level: Beginner
 ![profile Preview](./images/screenshot.png)
 
 
-## 👥 Authors  
+## 👥 Author 
 - **Dania Salama** - [DaniaSalamadr4](https://github.com/DaniaSalamhdr4)
