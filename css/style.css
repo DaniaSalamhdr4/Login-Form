@@ -15,14 +15,14 @@ body {
 }
 
 .wrapper {
-  width: 330px;
+  width: 380px;
   background-color: #fff;
   border-radius: 5px;
 }
 .wrapper .title {
   line-height: 80px;
   background-color: #8e44ad;
-  padding-left: 20px;
+  text-align: center;
   border-radius: 5px 5px 0 0;
   font-size: 25px;
   font-weight: 600;
@@ -30,12 +30,14 @@ body {
 }
 
 .wrapper form {
-  padding: 30px 20px 25px 20px;
+  padding: 30px 25px 25px 25px;
 }
 .wrapper form .row {
   height: 45px;
   margin-bottom: 15px;
   position: relative;
+    outline: none;
+
 }
 
 .wrapper form .row input {
@@ -45,7 +47,15 @@ body {
   border-radius: 5px;
   border: 1px solid lightqrey;
   font-size: 16 px;
+  outline: none;
+  transition: all 0.3s ease;
 }
+
+.wrapper form .row input:focus {
+  border-color: #8e44ad;
+  box-shadow: inset 0px 0px 2px 2px #8e44ad;
+}
+
 .wrapper form .row i {
   position: absolute;
   width: 47px;
@@ -60,13 +70,46 @@ body {
   border-radius: 5px 0 0 5px;
 }
 
-.wrapper form .button input{
-padding-left: 0px;
-   background: #8e44ad;
+.wrapper form .button input {
+  padding-left: 0px;
+  background: #8e44ad;
   border: 1px solid #8e44ad;
   color: #fff;
-  font-size: 18px;
+  font-size: 20px;
   cursor: pointer;
   font-weight: 500;
-  
+
+}
+
+.wrapper form .button input:hover {
+  background: #5f1480;
+}
+
+.wrapper form .pass {
+  margin: -8px 0 15px 0;
+}
+
+.wrapper form .pass a {
+  color: #7f8c8d;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.wrapper form .pass a:hover {
+  text-decoration: underline;
+}
+
+.wrapper form .signup-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 17px;
+}
+
+.wrapper form .signup-link a {
+  color: #7f8c8d;
+  text-decoration: none;
+}
+
+.wrapper form .signup-link a:hover {
+  text-decoration: underline;
 }
